@@ -1,0 +1,24 @@
+pretrained_base_model_path: './pretrained_weights/sd-image-variations-diffusers'
+pretrained_vae_path: './pretrained_weights/sd-vae-ft-mse'
+image_encoder_path: './pretrained_weights/sd-image-variations-diffusers/image_encoder'
+
+
+
+denoising_unet_path: "./pretrained_weights/MusePose/denoising_unet.pth"
+reference_unet_path: "./pretrained_weights/MusePose/reference_unet.pth"
+pose_guider_path: "./pretrained_weights/MusePose/pose_guider.pth"
+motion_module_path: "./pretrained_weights/MusePose/motion_module.pth"
+
+
+
+inference_config: "./configs/inference_v2.yaml"
+weight_dtype: 'fp16'
+# Reduce memory requirements for 24GB VRAM
+L: 48
+S: 8
+O: 1
+
+
+test_cases:
+  "./assets/images/my_example.jpg":
+    - "./assets/poses/align/img_my_example_video_tiktok_video_1.mp4"

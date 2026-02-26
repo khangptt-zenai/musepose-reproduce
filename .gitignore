@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+.DS_Store
+pretrained_weights
+output
+
+# Environment Models and Large Items
+venv/
+env/
+.env
+configs/temp_*.yaml
+facefusion/
+assets/poses/
+assets/images/*
+assets/videos/*
+!assets/images/ref.png
+!assets/videos/dance.mp4
